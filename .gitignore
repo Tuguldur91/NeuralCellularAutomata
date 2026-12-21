@@ -1,0 +1,12 @@
+# Local environments and configuration
+/.venv/
+/.agents/
+/.aws/
+/.codex/
+.env
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
