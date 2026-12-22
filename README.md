@@ -75,8 +75,7 @@ A lightweight neural network processes each cell's perception
 vector and predicts a residual state update.
 
 $$
-\Delta s =
-W_2\operatorname{ReLU}(W_1p+b_1)+b_2
+\Delta s = W_2\mathrm{ReLU}(W_1p+b_1)+b_2
 $$
 
 | Layer | Input | Output |
@@ -93,7 +92,7 @@ across all cells regardless of grid dimensions.
 A random binary mask introduces asynchronous cellular updates:
 
 $$
-M_{i,j}^{(t)} \sim \operatorname{Bernoulli}(0.5)
+M_{i,j}^{(t)} \sim \mathrm{Bernoulli}(0.5)
 $$
 
 Cellular viability is determined by the maximum alpha value
@@ -149,7 +148,7 @@ The optimization objective is:
 
 $$
 \theta^* =
-\arg\min_{\theta}
+\underset{\theta}{\mathrm{argmin}}
 \mathbb{E}_{T,M}[\mathcal{L}(\theta)]
 $$
 
